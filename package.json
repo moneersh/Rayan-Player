@@ -1,0 +1,19 @@
+{
+  "name": "rayan-fm-media-player",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "pages": "NUXT_APP_BASE_URL=/Rayan-FM-without-Moneer/Rayan-FM-Media-Player/ nuxt generate"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  }
+}
